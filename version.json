@@ -1,13 +1,16 @@
 {
-  "version": "1.4.24",
-  "installer_url": "https://github.com/McKimCreed/herb-releases/releases/download/v1.4.24/HerbSetup-1.4.24.exe",
-  "sha256": "b7750ece6c3b61a1f4800843ee847ed8cddd610731eb81ffd096dbdf8cdb1547",
+  "version": "1.4.25",
+  "installer_url": "https://github.com/McKimCreed/herb-releases/releases/download/v1.4.25/HerbSetup-1.4.25.exe",
+  "sha256": "677588c62ea4d73bcb5ce1a2125efbf38dd50a4a9ff3ba1e3c2b3497ba2c4cb0",
   "published": "2026-11-30",
-  "notes": "Conduit: routing a unit no longer deletes conduit in the unit below or beside it.",
+  "notes": "Fire alarm: strobe mounting, smoke detection and exits room by room; a pull station beside the panel.",
   "highlights": {
     "features": [],
     "fixes": [
-      "Replacing hand-drawn conduit only removes pieces inside the unit being routed (its floor and footprint), not the unit below or next door that its 3D view also shows"
+      "Click a room on the plan to set Strobes (wall only / ceiling) and Smoke detection (yes / no) for just that room; a wall-only gym keeps its ceiling clear",
+      "Each door of a room can be marked an exit or not: a door that is not an exit gets no pull station",
+      "A pull station goes beside the fire alarm control panel",
+      "A room split into extra devices because a candela rating is not in the stocked list says which rating it needed"
     ]
   }
 }
