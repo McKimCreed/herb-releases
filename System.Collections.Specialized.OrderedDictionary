@@ -1,23 +1,18 @@
 {
   "version": "1.5.0",
-  "installer_url": "https://github.com/McKimCreed/herb-releases/releases/download/revit-v1.5.0/HerbForRevitSetup-1.5.0.exe",
-  "sha256": "bd3ee7d642c847cb44b38f0646578fe4990ea8957c933ffa14441603c608df91",
+  "installer_url": "https://github.com/McKimCreed/herb-releases/releases/download/v1.5.0/HerbSetup-1.5.0.exe",
+  "sha256": "d97a5c20f514e8f390b5bcd7d879c0358e46c99f63525d33ca39d7f41ac5f4cd",
   "published": "2026-12-07",
-  "notes": "Herb for Revit 1.5.0: the Revit add-in now installs and updates on its own. Adds RF and Bonus Tools, Revit 2023, and better unit wiring and conduit routing.",
+  "notes": "Herb 1.5.0: Herb Studio and Herb for Revit are now two installs; this update adds Herb for Revit 1.5.0 alongside Herb Studio.",
   "highlights": {
     "features": [
-      "Herb for Revit is its own installer and updates from Check for Updates in Revit",
-      "164 RF and Bonus Tools in the Herb Tools box",
-      "Revit 2023 support",
-      "Route conduit: pick which circuits to route, or only the home runs",
-      "Route conduit: draw 'No Conduit' filled regions to keep runs out of areas with no ceiling",
-      "Model Checks: circuit loading, receptacle spacing (NEC 210.52), duplicate Marks"
+      "Herb Studio and Herb for Revit install and update separately",
+      "Save debug report from the Herb tray icon, to send in when something goes wrong",
+      "Herb Studio starts without console windows",
+      "MEP Monkey: nurse call and data outlets, healthcare fire alarm, dwelling receptacles by NEC 210.52(A)"
     ],
     "fixes": [
-      "Wire devices gives each switch its own group of lights and chains lights by type",
-      "Wire devices keeps kitchen circuits to receptacles within 5 ft",
-      "Route conduit no longer lifts a run overhead where there is no ceiling",
-      "Changes Revit does not commit are reported as not saved"
+      "Everything in Herb for Revit 1.5.0"
     ]
   }
 }
