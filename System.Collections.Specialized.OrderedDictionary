@@ -1,0 +1,23 @@
+{
+  "version": "1.5.0",
+  "installer_url": "https://github.com/McKimCreed/herb-releases/releases/download/revit-v1.5.0/HerbForRevitSetup-1.5.0.exe",
+  "sha256": "bd3ee7d642c847cb44b38f0646578fe4990ea8957c933ffa14441603c608df91",
+  "published": "2026-12-07",
+  "notes": "Herb for Revit 1.5.0: the Revit add-in now installs and updates on its own. Adds RF and Bonus Tools, Revit 2023, and better unit wiring and conduit routing.",
+  "highlights": {
+    "features": [
+      "Herb for Revit is its own installer and updates from Check for Updates in Revit",
+      "164 RF and Bonus Tools in the Herb Tools box",
+      "Revit 2023 support",
+      "Route conduit: pick which circuits to route, or only the home runs",
+      "Route conduit: draw 'No Conduit' filled regions to keep runs out of areas with no ceiling",
+      "Model Checks: circuit loading, receptacle spacing (NEC 210.52), duplicate Marks"
+    ],
+    "fixes": [
+      "Wire devices gives each switch its own group of lights and chains lights by type",
+      "Wire devices keeps kitchen circuits to receptacles within 5 ft",
+      "Route conduit no longer lifts a run overhead where there is no ceiling",
+      "Changes Revit does not commit are reported as not saved"
+    ]
+  }
+}
