@@ -1,14 +1,18 @@
 {
-  "version": "1.4.26",
-  "installer_url": "https://github.com/McKimCreed/herb-releases/releases/download/v1.4.26/HerbSetup-1.4.26.exe",
-  "sha256": "4dc925baeec3324b3813023d7368ee92ac3a8aef97c957424d7746d2404fedeb",
-  "published": "2026-11-30",
-  "notes": "New in Herb Tools: DraftXL draws Excel ranges as Revit drafting views or DXF.",
+  "version": "1.5.0",
+  "installer_url": "https://github.com/McKimCreed/herb-releases/releases/download/v1.5.0/HerbSetup-1.5.0.exe",
+  "sha256": "d97a5c20f514e8f390b5bcd7d879c0358e46c99f63525d33ca39d7f41ac5f4cd",
+  "published": "2026-12-07",
+  "notes": "Herb 1.5.0: Herb Studio and Herb for Revit are now two installs; this update adds Herb for Revit 1.5.0 alongside Herb Studio.",
   "highlights": {
-    "features": [],
+    "features": [
+      "Herb Studio and Herb for Revit install and update separately",
+      "Save debug report from the Herb tray icon, to send in when something goes wrong",
+      "Herb Studio starts without console windows",
+      "MEP Monkey: nurse call and data outlets, healthcare fire alarm, dwelling receptacles by NEC 210.52(A)"
+    ],
     "fixes": [
-      "DraftXL (Herb Tools): import an Excel range as a drafting view or a DXF, keep a history of imports, and see which are out of date",
-      "DraftXL opens only Excel workbooks, writes only .dxf files, and does not reach network paths just to show its history"
+      "Everything in Herb for Revit 1.5.0"
     ]
   }
 }
