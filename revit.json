@@ -1,17 +1,13 @@
 {
-  "version": "1.5.1",
-  "installer_url": "https://github.com/McKimCreed/herb-releases/releases/download/revit-v1.5.1/HerbForRevitSetup-1.5.1.exe",
-  "sha256": "6bc31a3e0932d147825a24e617e56f12b9857a659fd577da3a3041fbcb58252d",
-  "published": "2026-12-07",
-  "notes": "Herb for Revit 1.5.1: Route conduit fixes. Each run is drawn as one piece (one row in the conduit run schedule), and runs to lights stay out of No Conduit areas.",
+  "version": "1.5.2",
+  "installer_url": "https://github.com/McKimCreed/herb-releases/releases/download/revit-v1.5.2/HerbForRevitSetup-1.5.2.exe",
+  "sha256": "942210bf79d1cf0868aebfca5cb5a98c7e0b75aa0bc5c5e0cfb8d29dbe62a98e",
+  "published": "2026-12-08",
+  "notes": "Route conduit: overhead runs that start just outside the drawn ceiling now climb into it instead of crossing the room at 5'.",
   "highlights": {
-    "features": [
-      "Route conduit goes round a No Conduit area overhead when neither L-shaped path clears it"
-    ],
+    "features": [],
     "fixes": [
-      "Conduit runs are drawn as one piece, so the conduit run schedule lists each run once",
-      "Runs to and from lights and smoke detectors stay out of No Conduit areas",
-      "A device straight under its switch or the panel is fed straight down, not up and back"
+      "Route conduit: an IW/OH or OH run whose box sits just outside the ceiling region now runs in the wall to the ceiling and crosses overhead, instead of cutting across the room at in-wall height and coming up short."
     ]
   }
 }
