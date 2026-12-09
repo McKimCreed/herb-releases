@@ -1,13 +1,13 @@
 {
-  "version": "1.5.2",
-  "installer_url": "https://github.com/McKimCreed/herb-releases/releases/download/revit-v1.5.2/HerbForRevitSetup-1.5.2.exe",
-  "sha256": "942210bf79d1cf0868aebfca5cb5a98c7e0b75aa0bc5c5e0cfb8d29dbe62a98e",
-  "published": "2026-12-08",
-  "notes": "Route conduit: overhead runs that start just outside the drawn ceiling now climb into it instead of crossing the room at 5'.",
+  "version": "1.5.3",
+  "installer_url": "https://github.com/McKimCreed/herb-releases/releases/download/revit-v1.5.3/HerbForRevitSetup-1.5.3.exe",
+  "sha256": "cea577cf10faaff3399eb17bfbbe95605fa37798b3122d2b8e494cb214b1d5ee",
+  "published": "2026-12-09",
+  "notes": "Route Conduit: home runs rise from the panel in two neat rows, conduit never leans, and runs no longer touch or pass through each other or other boxes. Each run is listed once in the conduit run schedule.",
   "highlights": {
     "features": [],
     "fixes": [
-      "Route conduit: an IW/OH or OH run whose box sits just outside the ceiling region now runs in the wall to the ceiling and crosses overhead, instead of cutting across the room at in-wall height and coming up short."
+      "Home runs bunched at one riser above the panel; drops landed beside their boxes; runs crossed or ran through each other and other boxes; leaning conduit; runs split in the conduit run schedule"
     ]
   }
 }
