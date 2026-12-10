@@ -1,13 +1,13 @@
 {
-  "version": "1.5.3",
-  "installer_url": "https://github.com/McKimCreed/herb-releases/releases/download/revit-v1.5.3/HerbForRevitSetup-1.5.3.exe",
-  "sha256": "cea577cf10faaff3399eb17bfbbe95605fa37798b3122d2b8e494cb214b1d5ee",
-  "published": "2026-12-09",
-  "notes": "Route Conduit: home runs rise from the panel in two neat rows, conduit never leans, and runs no longer touch or pass through each other or other boxes. Each run is listed once in the conduit run schedule.",
+  "version": "1.5.4",
+  "installer_url": "https://github.com/McKimCreed/herb-releases/releases/download/revit-v1.5.4/HerbForRevitSetup-1.5.4.exe",
+  "sha256": "e5499ddea94f6d5c590ffb59b970452236408d53cc8fb9b3043183a913c599cf",
+  "published": "2026-12-10",
+  "notes": "Check for Updates works in Revit 2025.",
   "highlights": {
     "features": [],
     "fixes": [
-      "Home runs bunched at one riser above the panel; drops landed beside their boxes; runs crossed or ran through each other and other boxes; leaning conduit; runs split in the conduit run schedule"
+      "Check for Updates no longer fails in Revit 2025 with 'Cannot import name ServicePointManager'."
     ]
   }
 }
