@@ -1,13 +1,13 @@
 {
-  "version": "1.5.4",
-  "installer_url": "https://github.com/McKimCreed/herb-releases/releases/download/revit-v1.5.4/HerbForRevitSetup-1.5.4.exe",
-  "sha256": "e5499ddea94f6d5c590ffb59b970452236408d53cc8fb9b3043183a913c599cf",
-  "published": "2026-12-10",
-  "notes": "Check for Updates works in Revit 2025.",
+  "version": "1.5.5",
+  "installer_url": "https://github.com/McKimCreed/herb-releases/releases/download/revit-v1.5.5/HerbForRevitSetup-1.5.5.exe",
+  "sha256": "de576b4d08492edc5fd85bb5209a5129507d35b695b06ebda197e3e2d050de3b",
+  "published": "2026-12-16",
+  "notes": "Parameter Scheduler fix",
   "highlights": {
     "features": [],
     "fixes": [
-      "Check for Updates no longer fails in Revit 2025 with 'Cannot import name ServicePointManager'."
+      "Parameter Scheduler no longer fails with 'Error in readParamDatabase' when adding or applying parameters"
     ]
   }
 }
