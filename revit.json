@@ -1,13 +1,13 @@
 {
-  "version": "1.5.5",
-  "installer_url": "https://github.com/McKimCreed/herb-releases/releases/download/revit-v1.5.5/HerbForRevitSetup-1.5.5.exe",
-  "sha256": "de576b4d08492edc5fd85bb5209a5129507d35b695b06ebda197e3e2d050de3b",
-  "published": "2026-12-16",
-  "notes": "Parameter Scheduler fix",
+  "version": "1.5.6",
+  "installer_url": "https://github.com/McKimCreed/herb-releases/releases/download/revit-v1.5.6/HerbForRevitSetup-1.5.6.exe",
+  "sha256": "66b28e7bbc488d42dac5f12d3417a7ae0386c1c68980db9580b1d239f5d23d46",
+  "published": "2026-12-23",
+  "notes": "Conduit under windows fix",
   "highlights": {
     "features": [],
     "fixes": [
-      "Parameter Scheduler no longer fails with 'Error in readParamDatabase' when adding or applying parameters"
+      "Route Conduit: conduit from a box under a window now runs under the window and rises in the wall beside it, instead of going up through the glass"
     ]
   }
 }
